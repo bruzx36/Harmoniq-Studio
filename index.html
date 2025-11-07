@@ -1,0 +1,810 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Harmoniq Studio — Creative Agency</title>
+    <meta
+      name="description"
+      content="Harmoniq Studio — people-first creative agency. Case studies, client praise, team and contact."
+    />
+
+    <!-- Tailwind CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: { extend: { colors: { aFrom: "#0ea5a4", aTo: "#7c3aed" } } },
+      };
+    </script>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Poppins:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      body {
+        font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto,
+          Arial;
+      }
+      h1,
+      h2,
+      h3 {
+        font-family: "Poppins", Inter, sans-serif;
+      }
+      .card-hover {
+        transition: transform 0.35s cubic-bezier(0.2, 0.9, 0.2, 1),
+          box-shadow 0.35s;
+      }
+      .card-hover:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 12px 30px rgba(16, 24, 40, 0.12);
+      }
+      .img-cover {
+        object-fit: cover;
+        object-position: center;
+      }
+    </style>
+  </head>
+  <body class="bg-gray-50 text-gray-800 antialiased">
+    <!-- Top CTA bar -->
+    <div
+      class="bg-gradient-to-r from-[var(--aFrom,#0ea5a4)] to-[var(--aTo,#7c3aed)] text-white"
+    >
+      <div
+        class="max-w-7xl mx-auto px-6 py-2 flex justify-between items-center text-sm"
+      >
+        <div class="flex items-center gap-3">
+          <strong>Harmoniq Studio</strong
+          ><span class="opacity-90">— Trusted by teams worldwide</span>
+        </div>
+        <a
+          href="#contact"
+          class="bg-white text-[var(--aFrom,#0ea5a4)] px-3 py-1 rounded-md font-semibold"
+          >Get a free consult</a
+        >
+      </div>
+    </div>
+
+    <!-- Header -->
+    <header class="bg-white sticky top-0 z-40 shadow-sm">
+      <div
+        class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between"
+      >
+        <a href="#" class="flex items-center gap-3">
+          <div
+            class="w-10 h-10 rounded-full bg-gradient-to-tr from-[var(--aFrom,#0ea5a4)] to-[var(--aTo,#7c3aed)] flex items-center justify-center text-white font-bold"
+          >
+            H
+          </div>
+          <div>
+            <div class="text-lg font-semibold">Harmoniq Studio</div>
+            <div class="text-xs text-gray-400 -mt-1">
+              People-first creative agency
+            </div>
+          </div>
+        </a>
+
+        <!-- Desktop nav -->
+        <nav class="hidden lg:flex items-center gap-6">
+          <div class="relative group">
+            <button class="flex items-center gap-2 py-2 px-3">
+              Work
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                class="h-4 w-4 text-gray-600"
+                viewBox="0 0 20 20"
+                fill="currentColor"
+              >
+                <path
+                  d="M5.23 7.21a.75.75 0 011.06.02L10 10.94l3.71-3.71a.75.75 0 011.08 1.04l-4.25 4.25a.75.75 0 01-1.06 0L5.21 8.27a.75.75 0 01.02-1.06z"
+                />
+              </svg>
+            </button>
+            <div
+              class="absolute left-0 mt-2 w-80 bg-white border rounded-lg shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all"
+            >
+              <div class="p-4 grid grid-cols-2 gap-3">
+                <a href="#case-studies" class="p-2 rounded hover:bg-gray-50"
+                  >Branding & Identity</a
+                >
+                <a href="#case-studies" class="p-2 rounded hover:bg-gray-50"
+                  >Product Design</a
+                >
+                <a href="#case-studies" class="p-2 rounded hover:bg-gray-50"
+                  >Web Experiences</a
+                >
+                <a href="#case-studies" class="p-2 rounded hover:bg-gray-50"
+                  >Motion & Video</a
+                >
+                <a href="#case-studies" class="p-2 rounded hover:bg-gray-50"
+                  >Campaigns</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <div class="relative group">
+            <button class="flex items-center gap-2 py-2 px-3">
+              Services
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                class="h-4 w-4 text-gray-600"
+                viewBox="0 0 20 20"
+                fill="currentColor"
+              >
+                <path
+                  d="M5.23 7.21a.75.75 0 011.06.02L10 10.94l3.71-3.71a.75.75 0 011.08 1.04l-4.25 4.25a.75.75 0 01-1.06 0L5.21 8.27a.75.75 0 01.02-1.06z"
+                />
+              </svg>
+            </button>
+            <div
+              class="absolute left-0 mt-2 w-80 bg-white border rounded-lg shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all"
+            >
+              <div class="p-4 grid grid-cols-1 gap-2">
+                <a href="#services" class="p-2 rounded hover:bg-gray-50"
+                  >Design Strategy</a
+                >
+                <a href="#services" class="p-2 rounded hover:bg-gray-50"
+                  >UX Research</a
+                >
+                <a href="#services" class="p-2 rounded hover:bg-gray-50"
+                  >Visual Design</a
+                >
+                <a href="#services" class="p-2 rounded hover:bg-gray-50"
+                  >Development</a
+                >
+                <a href="#services" class="p-2 rounded hover:bg-gray-50"
+                  >Brand Ops</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <div class="relative group">
+            <button class="flex items-center gap-2 py-2 px-3">
+              About
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                class="h-4 w-4 text-gray-600"
+                viewBox="0 0 20 20"
+                fill="currentColor"
+              >
+                <path
+                  d="M5.23 7.21a.75.75 0 011.06.02L10 10.94l3.71-3.71a.75.75 0 011.08 1.04l-4.25 4.25a.75.75 0 01-1.06 0L5.21 8.27a.75.75 0 01.02-1.06z"
+                />
+              </svg>
+            </button>
+            <div
+              class="absolute left-0 mt-2 w-64 bg-white border rounded-lg shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all"
+            >
+              <div class="p-4 grid grid-cols-1 gap-2">
+                <a href="#about" class="p-2 rounded hover:bg-gray-50"
+                  >Our Story</a
+                >
+                <a href="#about" class="p-2 rounded hover:bg-gray-50">Team</a>
+                <a href="#about" class="p-2 rounded hover:bg-gray-50"
+                  >Careers</a
+                >
+                <a href="#about" class="p-2 rounded hover:bg-gray-50">Values</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="relative group">
+            <button class="flex items-center gap-2 py-2 px-3">
+              Resources
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                class="h-4 w-4 text-gray-600"
+                viewBox="0 0 20 20"
+                fill="currentColor"
+              >
+                <path
+                  d="M5.23 7.21a.75.75 0 011.06.02L10 10.94l3.71-3.71a.75.75 0 011.08 1.04l-4.25 4.25a.75.75 0 01-1.06 0L5.21 8.27a.75.75 0 01.02-1.06z"
+                />
+              </svg>
+            </button>
+            <div
+              class="absolute left-0 mt-2 w-64 bg-white border rounded-lg shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all"
+            >
+              <div class="p-4 grid grid-cols-1 gap-2">
+                <a href="#blog" class="p-2 rounded hover:bg-gray-50">Blog</a>
+                <a href="#" class="p-2 rounded hover:bg-gray-50"
+                  >Case studies</a
+                >
+                <a href="#" class="p-2 rounded hover:bg-gray-50">Guides</a>
+                <a href="#" class="p-2 rounded hover:bg-gray-50">Workshops</a>
+              </div>
+            </div>
+          </div>
+
+          <a href="#contact" class="px-4 py-2 rounded-md text-sm">Contact</a>
+          <a
+            href="#"
+            class="px-4 py-2 rounded-md bg-gradient-to-tr from-[var(--aFrom,#0ea5a4)] to-[var(--aTo,#7c3aed)] text-white text-sm"
+            >Start project</a
+          >
+        </nav>
+
+        <!-- Mobile -->
+        <div class="lg:hidden">
+          <button
+            id="openMobile"
+            class="p-2 rounded-md border"
+            aria-label="Open menu"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              class="h-6 w-6"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M4 6h16M4 12h16M4 18h16"
+              />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile slide-over -->
+      <div
+        id="mobilePanel"
+        class="fixed inset-0 z-50 hidden bg-black bg-opacity-40"
+      >
+        <div
+          class="absolute right-0 top-0 w-80 h-full bg-white shadow-xl p-6 overflow-auto"
+        >
+          <div class="flex items-center justify-between">
+            <div class="flex items-center gap-3">
+              <div
+                class="w-9 h-9 rounded-full bg-gradient-to-tr from-[var(--aFrom,#0ea5a4)] to-[var(--aTo,#7c3aed)] flex items-center justify-center text-white"
+              >
+                H
+              </div>
+              <div class="font-semibold">Harmoniq Studio</div>
+            </div>
+            <button id="closeMobile" class="p-2">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                class="h-6 w-6"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M6 18L18 6M6 6l12 12"
+                />
+              </svg>
+            </button>
+          </div>
+
+          <div class="mt-6 space-y-4">
+            <details class="p-2 border rounded">
+              <summary class="font-semibold">Work</summary>
+              <div class="mt-2 pl-3 flex flex-col gap-2">
+                <a href="#">Branding</a><a href="#">Product</a
+                ><a href="#">Web</a><a href="#">Motion</a
+                ><a href="#">Campaigns</a>
+              </div>
+            </details>
+            <details class="p-2 border rounded">
+              <summary class="font-semibold">Services</summary>
+              <div class="mt-2 pl-3 flex flex-col gap-2">
+                <a href="#">Strategy</a><a href="#">UX</a><a href="#">Design</a
+                ><a href="#">Dev</a><a href="#">Ops</a>
+              </div>
+            </details>
+            <details class="p-2 border rounded">
+              <summary class="font-semibold">About</summary>
+              <div class="mt-2 pl-3 flex flex-col gap-2">
+                <a href="#">Our Story</a><a href="#">Team</a
+                ><a href="#">Careers</a>
+              </div>
+            </details>
+            <a
+              href="#contact"
+              class="block mt-4 px-4 py-2 rounded bg-gradient-to-tr from-[var(--aFrom,#0ea5a4)] to-[var(--aTo,#7c3aed)] text-white text-center"
+              >Start project</a
+            >
+          </div>
+
+          <div class="mt-6 text-sm text-gray-500">
+            © <span id="yearMobile"></span> Harmoniq Studio
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Hero -->
+    <main>
+      <section
+        class="max-w-7xl mx-auto px-6 py-20 grid md:grid-cols-2 gap-10 items-center"
+      >
+        <div>
+          <h1 class="text-4xl md:text-5xl font-bold leading-tight">
+            Design that connects — people-first, results-driven
+          </h1>
+          <p class="mt-4 text-gray-600 max-w-xl">
+            We build brand experiences and digital products that customers
+            remember. From research to launch — we partner with teams to make
+            meaningful work.
+          </p>
+          <div class="mt-6 flex gap-3">
+            <a
+              href="#contact"
+              class="inline-flex items-center gap-2 px-6 py-3 rounded-md bg-gradient-to-tr from-[var(--aFrom,#0ea5a4)] to-[var(--aTo,#7c3aed)] text-white font-semibold shadow"
+              >Start a project</a
+            >
+            <a href="#case-studies" class="px-6 py-3 rounded-md border"
+              >See our work</a
+            >
+          </div>
+
+          <div class="mt-8 flex gap-4 text-sm text-gray-600">
+            <div class="flex items-center gap-2">
+              <strong>300+</strong><span>projects</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <strong>120+</strong><span>happy partners</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <strong>9.8</strong><span>avg NPS</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="relative">
+          <div class="rounded-2xl p-6 shadow-2xl bg-white">
+            <img
+              src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder"
+              alt="team"
+              class="h-80 w-full rounded-lg img-cover border"
+            />
+          </div>
+
+          <div
+            class="absolute -right-6 -bottom-6 w-48 p-4 bg-white border rounded-lg shadow-lg"
+          >
+            <div class="text-xs text-gray-500">Featured client</div>
+            <div class="mt-2 flex items-center gap-2">
+              <img
+                src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?q=80&w=200&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder"
+                alt="logo"
+                class="w-8 h-8 rounded-full img-cover"
+              />
+              <img
+                src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=200&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder"
+                alt="logo"
+                class="w-8 h-8 rounded-full img-cover"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Case Studies (grid with hover overlay quotes & people images) -->
+      <section id="case-studies" class="max-w-7xl mx-auto px-6 py-12">
+        <h2 class="text-2xl font-semibold text-center">
+          Selected case studies
+        </h2>
+        <p class="text-center text-gray-600 mt-2">
+          Real work, real outcomes — hear from the people we partnered with.
+        </p>
+
+        <div class="mt-8 grid md:grid-cols-3 gap-6">
+          <!-- card -->
+          <article class="relative rounded-lg overflow-hidden card-hover">
+            <img
+              src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder"
+              alt="project 1"
+              class="w-full h-64 img-cover"
+            />
+            <div
+              class="absolute inset-0 bg-gradient-to-t from-black/50 via-black/20 to-transparent flex flex-col justify-end p-6 text-white"
+            >
+              <div class="text-sm uppercase opacity-90">Branding</div>
+              <h3 class="text-xl font-semibold">Renew — brand refresh</h3>
+              <p class="mt-2 text-sm">
+                A complete repositioning and visual system for Renew.
+              </p>
+            </div>
+            <div class="absolute top-4 left-4 flex items-center gap-3">
+              <img
+                src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=200&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder"
+                alt="client"
+                class="w-10 h-10 rounded-full border img-cover"
+              />
+            </div>
+          </article>
+
+          <article class="relative rounded-lg overflow-hidden card-hover">
+            <img
+              src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder"
+              alt="project 2"
+              class="w-full h-64 img-cover"
+            />
+            <div
+              class="absolute inset-0 bg-gradient-to-t from-black/50 via-black/20 to-transparent flex flex-col justify-end p-6 text-white"
+            >
+              <div class="text-sm uppercase opacity-90">Product</div>
+              <h3 class="text-xl font-semibold">Glow — product launch</h3>
+              <p class="mt-2 text-sm">
+                UX and front-end for a fast-growing consumer app.
+              </p>
+            </div>
+            <div class="absolute top-4 left-4 flex items-center gap-3">
+              <img
+                src="https://images.unsplash.com/photo-1545996124-1f2b0c3f3f0b?q=80&w=200&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder"
+                alt="client"
+                class="w-10 h-10 rounded-full border img-cover"
+              />
+            </div>
+          </article>
+
+          <article class="relative rounded-lg overflow-hidden card-hover">
+            <img
+              src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder"
+              alt="project 3"
+              class="w-full h-64 img-cover"
+            />
+            <div
+              class="absolute inset-0 bg-gradient-to-t from-black/50 via-black/20 to-transparent flex flex-col justify-end p-6 text-white"
+            >
+              <div class="text-sm uppercase opacity-90">Campaign</div>
+              <h3 class="text-xl font-semibold">Bloom — awareness campaign</h3>
+              <p class="mt-2 text-sm">
+                Strategy and creative for a national campaign.
+              </p>
+            </div>
+            <div class="absolute top-4 left-4 flex items-center gap-3">
+              <img
+                src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=200&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder"
+                alt="client"
+                class="w-10 h-10 rounded-full border img-cover"
+              />
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Clients logos -->
+      <section class="max-w-7xl mx-auto px-6 py-8">
+        <div class="flex items-center justify-center gap-8 flex-wrap">
+          <img
+            src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?q=80&w=300&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder"
+            alt="logo"
+            class="h-10 w-auto grayscale opacity-80"
+          />
+          <img
+            src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=300&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder"
+            alt="logo"
+            class="h-10 w-auto grayscale opacity-80"
+          />
+          <img
+            src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?q=80&w=300&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder"
+            alt="logo"
+            class="h-10 w-auto grayscale opacity-80"
+          />
+          <img
+            src="https://images.unsplash.com/photo-1505685296765-3a2736de412f?q=80&w=300&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder"
+            alt="logo"
+            class="h-10 w-auto grayscale opacity-80"
+          />
+        </div>
+      </section>
+
+      <!-- Testimonials with hover reveal -->
+      <section
+        id="testimonials"
+        class="max-w-7xl mx-auto px-6 py-12 bg-gradient-to-b from-white to-indigo-50"
+      >
+        <h2 class="text-2xl font-semibold text-center">
+          Clients say — real words from real people
+        </h2>
+        <p class="text-center text-gray-600 mt-2">
+          We measure success by how our partners feel — hover a card to read
+          more.
+        </p>
+
+        <div class="mt-8 grid md:grid-cols-3 gap-6">
+          <div
+            class="relative rounded-lg overflow-hidden card-hover bg-white border"
+          >
+            <div class="p-6 flex gap-4 items-center">
+              <img
+                src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=200&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder"
+                alt="person1"
+                class="w-16 h-16 rounded-full img-cover"
+              />
+              <div>
+                <div class="font-semibold">Aisha Karim</div>
+                <div class="text-sm text-gray-500">CEO, Bloom Co.</div>
+              </div>
+            </div>
+            <div class="p-6 pt-0 text-gray-700">
+              "Harmoniq completely redefined our brand voice and helped us reach
+              a new audience — we saw 3x engagement."
+            </div>
+            <div
+              class="absolute inset-0 bg-white/95 p-6 opacity-0 hover:opacity-100 transition-opacity flex items-center justify-center text-center"
+            >
+              <div>
+                <p class="font-semibold">
+                  "Their research uncovered insights we didn't see — the final
+                  product exceeded expectations."
+                </p>
+                <p class="text-sm text-gray-500 mt-3">— Aisha, Bloom Co.</p>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="relative rounded-lg overflow-hidden card-hover bg-white border"
+          >
+            <div class="p-6 flex gap-4 items-center">
+              <img
+                src="https://images.unsplash.com/photo-1545996124-1f2b0c3f3f0b?q=80&w=200&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder"
+                alt="person2"
+                class="w-16 h-16 rounded-full img-cover"
+              />
+              <div>
+                <div class="font-semibold">Marco Diaz</div>
+                <div class="text-sm text-gray-500">Head of Product, Glow</div>
+              </div>
+            </div>
+            <div class="p-6 pt-0 text-gray-700">
+              "Fast, thoughtful, and collaborative. The team shipped a beautiful
+              product on time."
+            </div>
+            <div
+              class="absolute inset-0 bg-white/95 p-6 opacity-0 hover:opacity-100 transition-opacity flex items-center justify-center text-center"
+            >
+              <div>
+                <p class="font-semibold">
+                  "Their iterative design sprints saved us weeks — highly
+                  recommend."
+                </p>
+                <p class="text-sm text-gray-500 mt-3">— Marco, Glow</p>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="relative rounded-lg overflow-hidden card-hover bg-white border"
+          >
+            <div class="p-6 flex gap-4 items-center">
+              <img
+                src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?q=80&w=200&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder"
+                alt="person3"
+                class="w-16 h-16 rounded-full img-cover"
+              />
+              <div>
+                <div class="font-semibold">Lina Chen</div>
+                <div class="text-sm text-gray-500">CMO, Renew</div>
+              </div>
+            </div>
+            <div class="p-6 pt-0 text-gray-700">
+              "We hit our growth milestones after launch — Harmoniq's strategy
+              works."
+            </div>
+            <div
+              class="absolute inset-0 bg-white/95 p-6 opacity-0 hover:opacity-100 transition-opacity flex items-center justify-center text-center"
+            >
+              <div>
+                <p class="font-semibold">
+                  "Clear communication and thoughtful design — they were
+                  partners, not vendors."
+                </p>
+                <p class="text-sm text-gray-500 mt-3">— Lina, Renew</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Team section with hover bios -->
+      <section id="team" class="max-w-7xl mx-auto px-6 py-12">
+        <h2 class="text-2xl font-semibold text-center">Meet the team</h2>
+        <p class="text-center text-gray-600 mt-2">
+          People behind the work — click a profile to read a short bio.
+        </p>
+
+        <div class="mt-8 grid md:grid-cols-4 gap-6">
+          <div class="relative rounded-lg overflow-hidden card-hover">
+            <img
+              src="https://images.unsplash.com/photo-1545996124-1f2b0c3f3f0b?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder"
+              alt="team1"
+              class="w-full h-64 img-cover"
+            />
+            <div class="p-4 bg-white">
+              <div class="font-semibold">Omar Khalid</div>
+              <div class="text-sm text-gray-500">
+                Founder & Creative Director
+              </div>
+            </div>
+            <div
+              class="absolute inset-0 bg-white/95 p-4 opacity-0 hover:opacity-100 transition-opacity flex items-center justify-center text-center"
+            >
+              <div>
+                <p class="font-semibold">
+                  Omar leads creative strategy and has 12 years building
+                  memorable brands.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="relative rounded-lg overflow-hidden card-hover">
+            <img
+              src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder"
+              alt="team2"
+              class="w-full h-64 img-cover"
+            />
+            <div class="p-4 bg-white">
+              <div class="font-semibold">Sara Velasquez</div>
+              <div class="text-sm text-gray-500">Head of Product</div>
+            </div>
+            <div
+              class="absolute inset-0 bg-white/95 p-4 opacity-0 hover:opacity-100 transition-opacity flex items-center justify-center text-center"
+            >
+              <div>
+                <p class="font-semibold">
+                  Sara runs product sprints and mentors junior PMs.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="relative rounded-lg overflow-hidden card-hover">
+            <img
+              src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder"
+              alt="team3"
+              class="w-full h-64 img-cover"
+            />
+            <div class="p-4 bg-white">
+              <div class="font-semibold">Lina Park</div>
+              <div class="text-sm text-gray-500">Lead Designer</div>
+            </div>
+            <div
+              class="absolute inset-0 bg-white/95 p-4 opacity-0 hover:opacity-100 transition-opacity flex items-center justify-center text-center"
+            >
+              <div>
+                <p class="font-semibold">
+                  Lina oversees visual systems and creative ops.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="relative rounded-lg overflow-hidden card-hover">
+            <img
+              src="https://images.unsplash.com/photo-1511367461989-f85a21fda167?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder"
+              alt="team4"
+              class="w-full h-64 img-cover"
+            />
+            <div class="p-4 bg-white">
+              <div class="font-semibold">Ethan Brooks</div>
+              <div class="text-sm text-gray-500">Engineering Lead</div>
+            </div>
+            <div
+              class="absolute inset-0 bg-white/95 p-4 opacity-0 hover:opacity-100 transition-opacity flex items-center justify-center text-center"
+            >
+              <div>
+                <p class="font-semibold">
+                  Ethan builds resilient front-ends and design systems.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact / CTA -->
+      <section id="contact" class="max-w-4xl mx-auto px-6 py-12 text-center">
+        <h2 class="text-2xl font-semibold">Start something great</h2>
+        <p class="text-gray-600 mt-2">
+          Tell us about your project and we'll get back within 48 hours.
+        </p>
+
+        <form class="mt-6 grid grid-cols-1 gap-3 sm:grid-cols-3">
+          <input
+            type="text"
+            placeholder="Your name"
+            class="sm:col-span-1 p-3 border rounded-md"
+          />
+          <input
+            type="email"
+            placeholder="Email"
+            class="sm:col-span-1 p-3 border rounded-md"
+          />
+          <button
+            class="sm:col-span-1 p-3 rounded-md bg-gradient-to-tr from-[var(--aFrom,#0ea5a4)] to-[var(--aTo,#7c3aed)] text-white"
+          >
+            Request consult
+          </button>
+        </form>
+
+        <p class="text-sm text-gray-500 mt-3">
+          Or email
+          <a href="mailto:hello@harmoniq.studio" class="underline"
+            >hello@harmoniq.studio</a
+          >
+        </p>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white mt-12">
+      <div class="max-w-7xl mx-auto px-6 py-12 grid md:grid-cols-3 gap-6">
+        <div>
+          <div class="text-lg font-semibold">Harmoniq Studio</div>
+          <div class="text-sm text-gray-300 mt-2">
+            We create human-first digital experiences.
+          </div>
+        </div>
+
+        <div class="text-sm text-gray-300">
+          <div class="font-semibold">Services</div>
+          <div class="mt-2 flex flex-col gap-2">
+            <a href="#" class="hover:underline">Design Strategy</a>
+            <a href="#" class="hover:underline">Product Design</a>
+            <a href="#" class="hover:underline">Engineering</a>
+          </div>
+        </div>
+
+        <div class="text-sm text-gray-300">
+          <div class="font-semibold">Contact</div>
+          <div class="mt-2 flex flex-col gap-2">
+            <a href="#contact" class="hover:underline">Request consult</a>
+            <a href="mailto:hello@harmoniq.studio" class="hover:underline"
+              >hello@harmoniq.studio</a
+            >
+          </div>
+        </div>
+      </div>
+
+      <div class="border-t border-gray-800 py-4">
+        <div
+          class="max-w-7xl mx-auto px-6 flex items-center justify-between text-sm text-gray-400"
+        >
+          <div>
+            © <span id="year"></span> Harmoniq Studio — All rights reserved.
+          </div>
+          <div class="flex gap-4">
+            <a href="#" class="hover:underline">Privacy</a>
+            <a href="#" class="hover:underline">Terms</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      // set year
+      document.getElementById('year').textContent = new Date().getFullYear();
+      document.getElementById('yearMobile')?.textContent = new Date().getFullYear();
+
+      // mobile panel toggles
+      const openMobile = document.getElementById('openMobile');
+      const mobilePanel = document.getElementById('mobilePanel');
+      const closeMobile = document.getElementById('closeMobile');
+      openMobile?.addEventListener('click', ()=> mobilePanel.classList.remove('hidden'));
+      closeMobile?.addEventListener('click', ()=> mobilePanel.classList.add('hidden'));
+      mobilePanel?.addEventListener('click', (e)=>{ if(e.target === mobilePanel) mobilePanel.classList.add('hidden') });
+
+      // Accessibility: close on Escape
+      document.addEventListener('keydown', (e)=>{ if(e.key === 'Escape') mobilePanel?.classList.add('hidden') });
+    </script>
+  </body>
+</html>
